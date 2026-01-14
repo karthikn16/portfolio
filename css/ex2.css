@@ -1,0 +1,29 @@
+h1{
+    color :aqua;
+    font-weight: 300;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+ background-color: black;
+}
+.cl
+{
+    color: blue;
+    background-color: brown;
+    border: 0cqmax;
+
+
+}
+.container{
+ width: 80%;
+ margin: 80%;
+}
+a 
+{
+    text-decoration: none;
+}
+
+a :active{
+    color: brown;
+}
+a:active{
+    color: blue;
+}
